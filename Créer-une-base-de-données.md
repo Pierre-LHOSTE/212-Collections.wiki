@@ -34,4 +34,4 @@
 3. Sélectionnez l'option `Connect with MongoDB Compass` pour obtenir le lien de connexion à utiliser dans MongoDB Compass.
 4. Lien de connexion est de la forme `mongodb+srv://<user>:<password>@<le_lien_du_cluster>/`. Le lien de votre cluster est la partie `<le_lien_du_cluster>` qui se trouve juste après le caractère `@`.
 
-Pour vous connecter à sur 212-Collections, utilisez les identifiants que vous avez créés à l'étape 2, ainsi que le lien du cluster obtenu à l'étape 4. Assurez-vous de garder vos informations d'identification sécurisées et de mettre à jour les autorisations d'accès selon vos besoins.
+Pour vous connecter sur 212-Collections, utilisez les identifiants que vous avez créés à l'étape 2, ainsi que le lien du cluster obtenu à l'étape 4. Assurez-vous de garder vos informations d'identification sécurisées et de mettre à jour les autorisations d'accès selon vos besoins.
